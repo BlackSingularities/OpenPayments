@@ -11,13 +11,63 @@
       "title": "Widzisz, na co *idą pieniądze*",
       "lead": "Skanujesz paragon, a aplikacja rozpisuje pozycje, dobiera kategorię i pilnuje budżetów oraz płatności cyklicznych.",
       "shots": [
-        { "src": "../screenshots/android/01-start.png", "caption": "Miesiąc" },
-        { "src": "../screenshots/android/02-transakcje.png", "caption": "Transakcje" },
-        { "src": "../screenshots/android/03-budzety.png", "caption": "Budżety" },
-        { "src": "../screenshots/android/04-statystyki.png", "caption": "Statystyki" }
+        {
+          "src": "../screenshots/android/01-start.png",
+          "caption": "Miesiąc"
+        },
+        {
+          "src": "../screenshots/android/02-transakcje.png",
+          "caption": "Transakcje"
+        },
+        {
+          "src": "../screenshots/android/03-budzety.png",
+          "caption": "Budżety"
+        },
+        {
+          "src": "../screenshots/android/04-statystyki.png",
+          "caption": "Statystyki"
+        }
       ],
-      "features": ["skan paragonu offline", "pozycje z paragonu", "kategorie, które się uczą", "ostrzeżenia budżetowe", "płatności cykliczne", "eksport CSV"],
-      "meta": "Android 8 lub nowszy"
+      "features": [
+        "skan paragonu offline",
+        "pozycje z paragonu",
+        "kategorie, które się uczą",
+        "ostrzeżenia budżetowe",
+        "płatności cykliczne",
+        "eksport CSV"
+      ],
+      "meta": "Android 8 lub nowszy",
+      "en": {
+        "file": "android-en.png",
+        "title": "See where *your money goes*",
+        "lead": "Scan a receipt and the app lists the items, picks the category and keeps an eye on budgets and recurring payments.",
+        "features": [
+          "offline receipt scanning",
+          "items from the receipt",
+          "categories that learn",
+          "budget warnings",
+          "recurring payments",
+          "CSV export"
+        ],
+        "meta": "Android 8 or newer",
+        "shots": [
+          {
+            "caption": "Month"
+          },
+          {
+            "caption": "Transactions"
+          },
+          {
+            "caption": "Budgets"
+          },
+          {
+            "caption": "Statistics"
+          }
+        ]
+      }
     }
-  ]
+  ],
+  "en": {
+    "label": "household budget · receipt scanner"
+  }
 }
