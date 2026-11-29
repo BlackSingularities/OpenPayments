@@ -7,7 +7,7 @@
 
 <p align="center">
   <strong>Budżet domowy ze skanowaniem paragonów – widzisz, na co naprawdę idą pieniądze.</strong><br>
-  <em>Budżet domowy ze skanowaniem paragonów – widzisz, na co naprawdę idą pieniądze.</em>
+  <em>A household budget with receipt scanning – see where your money really goes.</em>
 </p>
 
 <p align="center">
