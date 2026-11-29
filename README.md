@@ -1,12 +1,27 @@
-# OpenPayments — budżet domowy na Androida
+<!-- header:start -->
+<h1 align="center">OpenPayments</h1>
 
-<!-- posters:start -->
 <p align="center">
-  <img src="docs/posters/android.png" alt="OpenPayments – Android" width="460">
+  <a href="https://redzikowski.com/portfolio/openpayments"><img src="docs/readme/icon.png" alt="OpenPayments" width="128" height="128"></a>
 </p>
 
-<p align="center"><a href="https://redzikowski.com/portfolio/openpayments">redzikowski.com/portfolio/openpayments</a></p>
-<!-- posters:end -->
+<p align="center">
+  <strong>Budżet domowy ze skanowaniem paragonów – widzisz, na co naprawdę idą pieniądze.</strong><br>
+  <em>Budżet domowy ze skanowaniem paragonów – widzisz, na co naprawdę idą pieniądze.</em>
+</p>
+
+<p align="center">
+  <a href="https://redzikowski.com/portfolio/openpayments"><img alt="download" src="https://img.shields.io/github/v/release/BlackSingularities/OpenPayments?label=download&color=fe7d37&filter=v*"></a>
+  <a href="https://buycoffee.to/adamredzikowski"><img alt="support buycoffee.to" src="https://img.shields.io/badge/support-buycoffee.to-ff5f5f"></a>
+  <img alt="Android 8+" src="https://img.shields.io/badge/Android-8%2B-34A853">
+</p>
+
+<p align="center">
+  <img src="docs/readme/screenshot-1.webp" alt="OpenPayments – Miesiąc (Android)" width="260">
+  <img src="docs/readme/screenshot-2.webp" alt="OpenPayments – Transakcje (Android)" width="260">
+  <img src="docs/readme/screenshot-3.webp" alt="OpenPayments – Budżety (Android)" width="260">
+</p>
+<!-- header:end -->
 
 Aplikacja do kontroli wydatków inspirowana [Sumply](https://www.sumply.pl/): ręczne wpisy, skanowanie paragonów,
 automatyczna kategoryzacja, budżety z ostrzeżeniami, płatności cykliczne i statystyki. Działa w pełni offline.
@@ -65,3 +80,13 @@ Wymagania: JDK 17 i Android SDK 36 (ścieżka w `local.properties`).
 
 ---
 Adam Rędzikowski · [redzikowski.com](https://redzikowski.com) · kontakt@redzikowski.com
+
+## Plakaty
+
+<!-- posters:start -->
+<p align="center">
+  <img src="docs/posters/android.png" alt="OpenPayments – Android" width="460">
+</p>
+
+<p align="center"><a href="https://redzikowski.com/portfolio/openpayments">redzikowski.com/portfolio/openpayments</a></p>
+<!-- posters:end -->
