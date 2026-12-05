@@ -1,3 +1,7 @@
+## 1.5.1
+
+- Obok „Postaw kawę” jest teraz także link PayPal do wsparcia rozwoju.
+
 ## 1.5.0
 
 - Import historii z banku z pliku CSV: Ustawienia → „Importuj historię z banku”, ikona na liście transakcji, menu „+” albo „Otwórz za pomocą OpenPayments” w menedżerze plików.
