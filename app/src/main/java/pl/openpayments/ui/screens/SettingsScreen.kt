@@ -168,6 +168,7 @@ fun SettingsScreen(vm: MainViewModel, nav: Nav, canLock: () -> Boolean) {
                 SettingRow.Action(Icons.Filled.Email, "Kontakt", "kontakt@redzikowski.com") { open("mailto:kontakt@redzikowski.com") },
                 SettingRow.Action(Icons.Filled.BugReport, pl.openpayments.feedback.FeedbackText.entryTitle, pl.openpayments.feedback.FeedbackText.entrySubtitle) { feedback = true },
                 SettingRow.Action(Icons.Filled.LocalCafe, "Postaw kawę", "Wesprzyj rozwój na buycoffee.to") { open("https://buycoffee.to/adamredzikowski") },
+                SettingRow.Action(Icons.Filled.Payments, "PayPal", "Wesprzyj rozwój przez PayPal") { open("https://paypal.me/AdamRedzikowski") },
             ))
         }
     }
